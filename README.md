@@ -2,6 +2,17 @@
 
 Digital certificate management with QR code verification, built with MongoDB, Express, React and Node.js.
 
+## Screenshots
+
+### Login
+![Login page](screenshots/login.png)
+
+### AdminLogin 
+![Dashboard](screenshots/Adminlogin.png)
+
+### StudentLogin
+![QR code](screenshots/Studentlogin.png)
+
 ## Features
 - JWT authentication with bcrypt password hashing
 - Role-based access: admins issue and revoke, students view and download their own
